@@ -56,6 +56,11 @@ ordering.
 | Flexible shaft coupling **(test rig)** | 5 mm to 5 mm, jaw or bellows, ≈ Ø19 × 25 mm | 1 + 1 spare | 3D-printer parts sellers (3DJake, RS FR) | — | Motor to minute arbor (`docs/test-rig.md` §5) |
 | Shaft collar **(test rig)** | Ø5 bore, with grub screw | 2 | RS FR / Accu | — | Clutch preload behind the cannon pinion |
 | Standoffs **(test rig)** | M3 × 30 mm, female-female | 4 | RS FR / Accu | — | NEMA 17 behind the back plate |
+| Bells, sample set (E1, E2) | small **open** brass bells, Ø 20 mm, Art. D-H16/10 (not jingle bells, not plated) | 8 | Volkskunstwelt (DE), 0.25 € each | https://www.volkskunstwelt.de/Zubehoer/Bastelzubehoer/messinggloeckchen-o-20mm.html | To choose the ages', Death's and the genie's bells by ear (`docs/e1-design.md` §17.3; Paul, PR #26) |
+| Bells, sample set (E1, E2) | "100 Messing-Glöckchen, in 3 Größen sortiert", bell-shaped, Art. 1004024 | 1 pack | Jetzt kommt Kurth (DE), 7.99 € | https://jetzt-kommt-kurth.de/kreativ/gloeckchen-schellen/ | Three sizes to compare |
+| Bells, sample set (E1, E2) | "Messingglocken", 17 × 14 to 25 × 20 mm, 100 assorted, Art. W-91567 | 1 pack (optional) | WL-Versand (DE), 9.80 € | https://www.wl-versand.de/shop/basteln-werken/saisonbasteln/weihnachten/messingglocken | A second maker; ⚠ check shipping to France |
+| Bell, sample (E1 genie) | "Clochette en laiton rustique – petit modèle", Ø 25 × H 40 mm | 1–2 | Unikfactory (FR), 4.20–7.80 € | https://unikfactory.com/produit/clochette-en-laiton-rustique-petit-modele/ | A hand-made bell, tried for the genie's tone |
+| Bell, tone reference | pressed polished brass clock bell Ø 32 × 13 mm, Art. 095010 | 1 | Boley (DE), price on request | https://boley.de/de/shop/242.messing,-poliert/95010.glocken | ⚠ Boley may sell only to the trade; fallback Selva Ø 42 (45.99 €) |
 
 ## Batch 2 — v1 clock (quantities from the architecture; refine per module)
 
@@ -235,7 +240,7 @@ H-bridge row's four duals keep a spare channel.
 | Steel wire | Ø0.5, stainless or piano wire | 0.2 m | the follower lever to the shoulder lever (≈ 70 mm) | model shops ⚠ |
 | Extension spring | small steel, Ø ≈ 2.4, ≈ 9 mm long (D13) | 1 (+ 2 spares) | the sceptre's flick; rate set on the test bell | Sodemann / Accu FR ⚠ choose |
 | Leaf spring | thin spring steel strip, 0.2–0.3 × 2 mm | 1 (+ spares) | the cross shaft's detent | ⚠ to choose |
-| Bell | small brass bell, Ø ≈ 20–25, **a little lower in pitch than E2's** (`docs/e1-design.md` §12) | 1 (+ 1 spare) | the genie's hand bell. Buy or make: for decision (`docs/e1-design.md` §17.2) | ⚠ to decide |
+| Bell | small brass bell, Ø ≈ 20–25, **a little lower in pitch than E2's** (`docs/e1-design.md` §12) | 1 (+ 1 spare) | the genie's hand bell, chosen by ear from the Batch 1 sample set (Paul, PR #26; `docs/e1-design.md` §17.3) | from the Batch 1 sample set |
 | Hourglass | — | — | printed and painted, not bought (Paul, 8 Nov 2026; `docs/e1-design.md` §17.1) | — |
 | Micro metal gearmotor | ≈ 200 rpm under load (100:1 HP 6 V class) | counted (one of the 7 DC gearmotors) | E1, bell and glass | Gotronic (Pololu) ⚠ check the speed under load |
 | Subminiature roller-lever microswitch | as E2's | counted (2 of Batch 2's microswitches) | the bell lock, the count wheel's home | Gotronic ⚠ choose |
