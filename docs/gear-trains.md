@@ -365,6 +365,15 @@ difficult to implement."
     stepper module except M1 then runs at the same rate.
 - **M3 cams:** convention B, applied in §6. Architecture §6 (witness sensors) and §13 are
   updated.
+- **M5 detail design** (PR after #24; `docs/m5-design.md` §15). Two entries of `spec/clock.yaml`
+  changed form, not ratio, and the tables in §8 are regenerated:
+  - The five planet trains are at **module 0.8** (Paul, PR #20). Tooth counts and drifts are
+    unchanged; capacities fall by 0.64 [D: m²] and every safety factor stays ≥ 17.
+  - `M5.moon_arm` is **48/23 × 31/17 × 39/12** at module 0.8 with 6 mm faces. It is the same
+    ratio as 78/23 × 62/17 [D: both are 4836/391], so its drift is still +0.578°/century. Three
+    external meshes make the Moon turn forwards with no idler, and the smaller wheels fit inside
+    the Earth's drum. Where §2 and §5 above say "8 mm faces on `M5.moon_arm`", read 6 mm on this
+    train; `M5.earth` keeps 8 mm.
 
 ## 8. Generated tables
 
@@ -420,12 +429,12 @@ Errors are against the target value. Drift is the accumulated error of the displ
 | `M3.variation` | v1.5 | 37/91 × 12/38 × 12/91 | 3 | 2664/157339 | 59 d 1 h 28 min 5.75 s | +0.733 s | -0.0320 | — | ≤ 1.0°/c | 93 mm (m 1) | OK |
 | `M3.lunar_node` | v1.5 | 23/152 × 17/140 | 2 | 391/21280 | 54 d 10 h 11 min 11.62 s | +9.714 s | -0.4991 | — | ≤ 1.0°/c | 154 mm (m 1) | OK |
 | `M5.earth` | v1 | 15/99 × 13/97 × 12/89 | 3 | 260/94963 | 365 d 5 h 48 min 45.22 s | +10.169 s | -0.0116 | ±0.0005 | ≤ 1.0°/c | 101 mm (m 1) | OK |
-| `M5.mercury` | v1 | [`M5.earth`] × 135/67 × 136/66 | 2 | 795600/69987731 | 87 d 23 h 14 min 32.69 s | +4.886 s | -0.0961 | ±0.0007 | ≤ 1.0°/c | 138 mm (m 1) | OK |
-| `M5.venus` | v1 | [`M5.earth`] × 70/63 × 79/54 | 2 | 102700/23076009 | 224 d 16 h 41 min 25.72 s | -2.98 min | +0.5385 | ±0.0003 | ≤ 1.0°/c | 81 mm (m 1) | OK |
-| `M5.mars` | v1 | [`M5.earth`] × 35/48 × 35/48 | 2 | 79625/54698688 | 686 d 22 h 18 min 47.66 s | +34.53 min | -0.6681 | ±0.0033 | ≤ 1.0°/c | 50 mm (m 1) | OK |
-| `M5.jupiter` | v1 | [`M5.earth`] × 15/56 × 17/54 | 2 | 5525/23930676 | 4330 d 14 h 22 min 23.20 s | +17.88 h | -0.5224 | ±0.1576 | ≤ 1.0°/c | 58 mm (m 1) | OK |
-| `M5.saturn` | v1 | [`M5.earth`] × 17/75 × 12/80 | 2 | 221/2374075 | 10746 d 22 h 23 min 51.24 s | -108.30 h | +0.5139 | ±0.3786 | ≤ 1.0°/c | 82 mm (m 1) | OK |
-| `M5.moon_arm` | v1 | [`M5.earth`] × 78/23 × 62/17 | 2 | 1257360/37130533 | 29 d 12 h 44 min 2.88 s | -3.312 s | +0.5780 | — | ≤ 1.0°/c | 80 mm (m 1) | OK |
+| `M5.mercury` | v1 | [`M5.earth`] × 135/67 × 136/66 | 2 | 795600/69987731 | 87 d 23 h 14 min 32.69 s | +4.886 s | -0.0961 | ±0.0007 | ≤ 1.0°/c | 110 mm (m 0.8) | OK |
+| `M5.venus` | v1 | [`M5.earth`] × 70/63 × 79/54 | 2 | 102700/23076009 | 224 d 16 h 41 min 25.72 s | -2.98 min | +0.5385 | ±0.0003 | ≤ 1.0°/c | 65 mm (m 0.8) | OK |
+| `M5.mars` | v1 | [`M5.earth`] × 35/48 × 35/48 | 2 | 79625/54698688 | 686 d 22 h 18 min 47.66 s | +34.53 min | -0.6681 | ±0.0033 | ≤ 1.0°/c | 40 mm (m 0.8) | OK |
+| `M5.jupiter` | v1 | [`M5.earth`] × 15/56 × 17/54 | 2 | 5525/23930676 | 4330 d 14 h 22 min 23.20 s | +17.88 h | -0.5224 | ±0.1576 | ≤ 1.0°/c | 46 mm (m 0.8) | OK |
+| `M5.saturn` | v1 | [`M5.earth`] × 17/75 × 12/80 | 2 | 221/2374075 | 10746 d 22 h 23 min 51.24 s | -108.30 h | +0.5139 | ±0.3786 | ≤ 1.0°/c | 66 mm (m 0.8) | OK |
+| `M5.moon_arm` | v1 | [`M5.earth`] × 48/23 × 31/17 × 39/12 | 3 | 1257360/37130533 | 29 d 12 h 44 min 2.88 s | -3.312 s | +0.5780 | — | ≤ 1.0°/c | 40 mm (m 0.8) | OK |
 | `M5.moon_globe` | v1 | 19/83 × 25/169 | 2 | 475/14027 | 29 d 12 h 44 min 2.88 s | -5.403 s | +0.9429 | ±0.0000 | ≤ 1.0°/c | 171 mm (m 1) | OK |
 | `M6.sidereal` | v1 | 34/37 × 44/39 × 59/61 | 3 | 88264/88023 | 0 d 23 h 56 min 4.09 s | -9.83e-04 s | +0.1504 | — | ≤ 0.25°/c | 63 mm (m 1) | OK |
 | `M6.year` | v2 | 15/99 × 13/97 × 12/89 | 3 | 260/94963 | 365 d 5 h 48 min 45.22 s | +10.169 s | -0.0116 | ±0.0005 | ≤ 2.0°/c | 101 mm (m 1) | OK |
@@ -456,13 +465,13 @@ Allowable root stress 9.75 MPa; face width 4 mm unless the train sets its own; r
 | `M3.evection` | 4 mm | 12/53 | 253 N·mm | 10.0 N·mm | 0.39 MPa | 25 | 30 … 127 N·mm |
 | `M3.variation` | 4 mm | 12/91 | 435 N·mm | 10.0 N·mm | 0.22 MPa | 43 | 30 … 217 N·mm |
 | `M3.lunar_node` | 4 mm | 17/140 | 827 N·mm | 10.0 N·mm | 0.12 MPa | 83 | 30 … 414 N·mm |
-| `M5.earth` | 8 mm | 12/89 | 850 N·mm | 138.9 N·mm | 1.59 MPa | 6 | 179 … 425 N·mm |
-| `M5.mercury` | 4 mm | 135/67 | 271 N·mm | 10.0 N·mm | 0.36 MPa | 27 | 30 … 136 N·mm |
-| `M5.venus` | 4 mm | 70/63 | 357 N·mm | 10.0 N·mm | 0.27 MPa | 36 | 30 … 178 N·mm |
-| `M5.mars` | 4 mm | 35/48 | 350 N·mm | 10.0 N·mm | 0.28 MPa | 35 | 30 … 175 N·mm |
-| `M5.jupiter` | 4 mm | 17/54 | 319 N·mm | 10.0 N·mm | 0.31 MPa | 32 | 30 … 160 N·mm |
-| `M5.saturn` | 4 mm | 12/80 | 382 N·mm | 10.0 N·mm | 0.26 MPa | 38 | 30 … 191 N·mm |
-| `M5.moon_arm` | 8 mm | 78/23 | 82 N·mm | 3.0 N·mm | 0.36 MPa | 27 | 9 … 41 N·mm |
+| `M5.earth` | 8 mm | 12/89 | 850 N·mm | 144.4 N·mm | 1.66 MPa | 6 | 195 … 425 N·mm |
+| `M5.mercury` | 4 mm | 135/67 | 174 N·mm | 10.0 N·mm | 0.56 MPa | 17 | 30 … 87 N·mm |
+| `M5.venus` | 4 mm | 70/63 | 228 N·mm | 10.0 N·mm | 0.43 MPa | 23 | 30 … 114 N·mm |
+| `M5.mars` | 4 mm | 35/48 | 224 N·mm | 10.0 N·mm | 0.43 MPa | 22 | 30 … 112 N·mm |
+| `M5.jupiter` | 4 mm | 17/54 | 204 N·mm | 10.0 N·mm | 0.48 MPa | 20 | 30 … 102 N·mm |
+| `M5.saturn` | 4 mm | 12/80 | 245 N·mm | 10.0 N·mm | 0.40 MPa | 24 | 30 … 122 N·mm |
+| `M5.moon_arm` | 6 mm | 48/23 | 24 N·mm | 3.0 N·mm | 1.21 MPa | 8 | 9 … 12 N·mm |
 | `M5.moon_globe` | 4 mm | 25/169 | 1125 N·mm | 10.0 N·mm | 0.09 MPa | 113 | 30 … 563 N·mm |
 | `M6.sidereal` | 4 mm | 34/37 | 245 N·mm | 10.0 N·mm | 0.40 MPa | 25 | 30 … 123 N·mm |
 | `M6.year` | 4 mm | 12/89 | 425 N·mm | 10.0 N·mm | 0.23 MPa | 43 | 30 … 213 N·mm |
@@ -477,7 +486,7 @@ Motor 17HS19-2004S1 (NEMA 17, 1.8°): holding torque 0.59 N·m at 2.0 A [S: data
 | M1b | 1:1 | 6.03 mN·m | 6.029 mN·m | 24× |
 | M2 | 24:1 | 32.31 mN·m | 1.662 mN·m | 89× |
 | M3 | 24:1 | 5.98 mN·m | 0.307 mN·m | 480× |
-| M5 | 24:1 | 5.94 mN·m | 0.306 mN·m | 483× |
+| M5 | 24:1 | 5.96 mN·m | 0.307 mN·m | 481× |
 | M6 | 24:1 | 18.79 mN·m | 0.967 mN·m | 153× |
 
 <!-- END GENERATED -->

@@ -259,6 +259,23 @@ motor: it is driven by M2's arbor W.
 | Screws M3 + heat-set inserts | M3 × 10, ISO 7380 | 4 + 4 | the deck to the spine [E: not yet modelled as holes] | as Batch 1 |
 | Filament | PETG (deck, bracket), PLA (gears, turntable, rail, figures) | ≈ 0.3 kg | [E: 546 cm³ of printed parts in the model × 1.25 g/cm³ = 0.68 kg if solid; about 40–50 % of that with walls and 20 % infill] | as Batch 1 |
 
+### Batch 2 — M5 rows, detail design part 1 (the planetarium) [E]
+
+Quantities from `cad/modules/m5_planets/` (`docs/m5-design.md` §15). They count towards the
+"ground rod, brass tube, bearings, fasteners" row above. The Moon globe's parts come with part 2.
+
+| Item | Spec | Qty [E] | How the quantity was counted | Supplier |
+|---|---|---|---|---|
+| Ground rod Ø3 | DIN 175 h9 | 0.14 m | the fixed centre arbor, 136 mm [D: model] | as Batch 1 |
+| Brass tube, 0.45 mm wall | OD 4, 5, 6, 7, 8, 9, 10 mm | 129 / 120 / 97 / 85 / 35 / 28 / 20 mm | Mercury, Venus, fixed, Earth, Mars, Jupiter, Saturn [D: model]; one 300 mm length of each is enough, and OD 10 is a size M1 and M2 did not use | as Batch 1 |
+| Ground rod Ø5 | DIN 175 h9 | 0.33 m | Mercury 81, Y2 55, Venus 36, Saturn 34, Mars 25, Jupiter 20, Y1, D and R1 25 each [D: model] | as Batch 1 |
+| Rod Ø2 | steel pin | 0.12 m | two Moon pins and the Moon arbor (≈ 27 mm each), three cluster pins and two clamp keys (8 mm each) | as Batch 1 |
+| Bearing MR85ZZ | 5 × 8 × 2.5 | 18 | bridge plate 6, front 2, mid 1, back 5, rear 4 [D: model] | as Batch 1 |
+| Threaded rod M4 + nuts and washers | A2, ≈ 115 mm | 4 + 8 + 8 | the four tie rods through the five plates | as Batch 1 |
+| Screws M2 × 10 + nuts | A2, ISO 4762 | 6 + 6 | the pinch screws of the five output wheels and the Earth's clamp collar | as Batch 1 |
+| NEMA 17, TMC2209, D16 mount set | as the D16 row | counted | M5's stepper | as Batch 1 |
+| Filament | PETG (five plates, pillars, adapter, clamp), PLA (wheels, drum, arms, dial; gold, black, azure) | ≈ 1.3 kg | [E: the model's printed volume is 1355 cm³ of plates and pillars and 747 cm³ of wheels, drum, arms, dial and band; × 1.25 g/cm³ = 2.6 kg solid, about half with walls and 20–30 % infill. Lightening holes in the plates (part 2) will cut this] | as Batch 1 |
+
 ## Batch 3 — v1.5 / v2
 
 | Item | Qty [E] | Note |
