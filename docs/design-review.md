@@ -54,7 +54,7 @@ passed on wrongly (one of them by this session). The shared documents (`architec
 ### 1.3 Open pull requests
 
 - **PR #27 (E1, docs only):** records the bell decision (a sample set chosen by ear) and where to buy
-  it. No decision needed; it only waits to be merged.
+  it. **Merged by Paul on 9 December, after this review was written.**
 - **PR #28 (M5 part 1):** waits for three decisions (§4.1).
 
 ---
@@ -277,7 +277,7 @@ field for it (`firmware/core/persist.h:135`).
 
 | # | Item | Recommendation |
 |---|---|---|
-| 1 | **PR #27** (E1 bells, docs) | merge |
+| 1 | **PR #27** (E1 bells, docs) | merged, 9 Dec |
 | 2 | **PR #28, Moon train** 48/23 × 31/17 × 39/12: same ratio, three meshes, no idler | approve |
 | 3 | **PR #28, drum Ø100** instead of Ø95 (inside the photo's ±10 %) | approve |
 | 4 | **PR #28, drum depth 26 mm** (20 mm only if the rig shows a much lighter Moon load) | approve 26 mm |
@@ -336,7 +336,7 @@ field for it (`firmware/core/persist.h:135`).
 
 ## 6. Proposed order of work
 
-1. **Paul:** merge PR #27; decide PR #28's three items.
+1. **Paul:** decide PR #28's three items (PR #27 is merged).
 2. **One "consistency" PR** (no new design): renumber D17–D19 and index the decisions; bring the
    spec, the firmware, the simulator and the documents to Bordeaux mean time and to E1's one motor;
    correct the resync rule, the hour's timeline and the quiet-hours rule as decided in §4.2; fix
