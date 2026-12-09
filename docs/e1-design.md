@@ -5,8 +5,8 @@ gallery. The genie on the left (A1) strikes his hand bell with his sceptre, once
 the age's strokes. The genie on the right (A2) turns his hourglass each hour, half a turn,
 alternately right and left.
 
-**Status: detail design part 1 merged (PR #23). The hourglass is a printed, painted figure (§17.1). The bells
-are for decision (§17.2).** The concept was settled on PR #18 (Paul, 7–8 Nov 2026; §12, §15): **one
+**Status: detail design part 1 merged (PR #23). The hourglass is a printed, painted figure (§17.1). The bells:
+a sample set, chosen by ear (§17.2, decided); where to buy it (§17.3).** The concept was settled on PR #18 (Paul, 7–8 Nov 2026; §12, §15): **one
 forward-only motor, a count wheel, and a rigid cross shaft to the glass.**
 Tags as in `docs/reference-notes.md`: [S] sourced, [D] derived,
 [E] estimate, [?] unclear.
@@ -740,6 +740,47 @@ One decision covers all three, so the purchase can be made in one order. E2's ow
 - The Batch 2 bell rows stay (E1 1 + 1, E2 2 + 1) until the choice is made.
 - With C: brass round bar CuZn39Pb3, Ø 25 mm, ≈ 0.2 m.
 
-**Decision needed from Paul.**
-1. **The bells:** A, a sample set of small brass bells chosen by ear, with C (made on the drill press) as the
-   fallback. *Recommended.* Or B, or C at once.
+**Decided: A** (Paul, PR #26, 8 Dec 2026: "I like suggestion A (a sample set chosen by ear, recommended)").
+Making them on the drill press (C) stays the fallback.
+
+### 17.3 Where to buy the sample set (8 Dec 2026)
+
+Each product page below was read on 8 Dec 2026 [S: the page as cited]. Prices include VAT, with shipping on top.
+
+**Two traps.**
+- Many "brass bells" are **jingle bells**: closed balls with a slit, called "Schellen", "Rollen-" or
+  "Kreuzrollen-Glöckchen", or "Knopfschellen". Jingle bells do not ring when struck, so they are left out.
+- Some are **brass-plated** sheet steel or tinplate ("vermessingt", "Weißblech mit Messing-Beschichtung"). These
+  are left out too.
+
+| Candidate | Size | What the page says | Price | Why |
+|---|---|---|---|---|
+| **Volkskunstwelt, "Messingglöckchen Ø 20 mm"**, Art. D-H16/10 (Germany) | Ø 20 × H 20 mm | "Glöckchen mit Fadenloch aus Messing"; single pieces; "versandfertig: sofort"; France is in its country list [S: https://www.volkskunstwelt.de/Zubehoer/Bastelzubehoer/messinggloeckchen-o-20mm.html] | **0.25 € each** | Exactly the scale size, solid brass by its wording. Buy **8**. The same bell appeared earlier at Dregeno (§17.2) |
+| **Jetzt kommt Kurth, "100 Messing-Glöckchen, in 3 Größen sortiert"**, Art. 1004024 (Germany) | three sizes, not stated | "In Glockenform mit Öse zum Aufhängen" [S: https://jetzt-kommt-kurth.de/kreativ/gloeckchen-schellen/] | **7.99 €** per 100 | Bell-shaped (not jingle) brass bells in three sizes: a wide choice for very little |
+| **WL-Versand, "Messingglocken"**, Art. W-91567 (Germany) | 17 × 14 to 25 × 20 mm, assorted | "100 Glocken … in verschiedenen Größen"; "Sofort Lieferbar". Material not stated beyond the name; shipping to France not stated [S: https://www.wl-versand.de/shop/basteln-werken/saisonbasteln/weihnachten/messingglocken] | **9.80 €** per 100 | Covers 17–25 mm. Optional: a second maker, if Kurth's ring poorly |
+| **Unikfactory, "Clochette en laiton rustique – petit modèle"** (France) | Ø 25 × H 40 mm | "Laiton vieilli … fabrication artisanale"; free delivery in France over 120 € [S: https://unikfactory.com/produit/clochette-en-laiton-rustique-petit-modele/] | 4.20–7.80 € | A heavier, hand-made bell, likely a fuller tone. Taller than scale (40 against ≈ 15 mm), so for the genie only if its tone wins. Buy **1–2** |
+| **Boley, "Glocken Messing 32 mm 13 mm"**, Art. 095010 (Germany) | Ø 32 × H 13 mm | "Messingglocken – gepresst, poliert und einer Vierkantbohrung 5x5mm"; **no price on the page** [S: https://boley.de/de/shop/242.messing,-poliert/95010.glocken] | ask | The **tone reference**: a real clock bell to judge the small ones against. Boley sells to the trade, so it may need an account or a quote. The Ø 36 (095011) is its tuned "bim-bam" partner |
+
+- **Fallback for the reference:** Selva's smallest brass clock bell is Ø 42 mm, at 45.99 €
+  [S: https://www.selva.de/de/grossuhr-ersatzteile/glocken-zubehoer/glocken/]. It is bigger and dearer than
+  needed, so buy it only if Boley will not sell.
+- **None of the pages says whether its bells have a clapper.** If one does, remove it: the figures strike the
+  bells from outside.
+- **Total** [D]: about **20–40 €** plus shipping from two or three German shops (8 × 0.25 + 7.99 + 9.80 + one
+  Unikfactory bell), plus the Boley bell at its quoted price. It goes in **BOM Batch 1** with the event-motor
+  noise test.
+
+**How to choose them, in the local phase.**
+1. Hang each bell by its loop from a thread, as it will hang (E2) or be held at its crown (E1). Strike it near
+   the rim with a printed striker, the age's attribute or the genie's sceptre, and listen.
+   - Keep the bells that ring for a second or more.
+   - Drop those that clunk.
+2. From the keepers, pick:
+   - **the ages' bell** (E2);
+   - **Death's bell** (E2);
+   - **the genie's bell (E1): a little lower than the ages'.**
+   A phone tuner app gives each note's pitch, so "a little lower" can be checked: a semitone to a tone [E].
+3. If the genie's best candidate is too high, file its rim's wall thinner, which lowers the note [E, §12 item 4].
+   If none rings well, make the bells on the drill press (C).
+4. Measure the chosen bells (diameter, height, loop). The CAD's bell parameters and mounts are then sized from
+   the real parts, in E1 part 2 and E2's figures part.
