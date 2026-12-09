@@ -253,7 +253,8 @@ To size from a photograph (§10), all parameters until then:
    arm, with the fixed wheel behind the Sun disc (§5). **Revised after the photographs: A′, the central
    disc as the Earth's drum (§14.4), approved by Paul on 8 Nov 2026.**
 3. **Module 0.8** for the planet and Moon trains, **1.0** for the year train and the motor
-   reduction (§6).
+   reduction (§6). *(The detail design builds the motor reduction at module 1.25, as M2's: §15.1
+   item 7.)*
 4. **The Moon globe: B**, a daily belt up to a small cassette behind the lunette (§7).
 5. **The globe's axis** (§8) and **the dial's look** (§9): from photographs; parameters until
    then.
@@ -393,18 +394,80 @@ are plain in part 1.*
 
 ### 15.1 What changed from the concept, and why
 
-1. **Five plates, not two.** A wheel centred on the axis blocks every arbor that stands inside
-   its radius, and the Earth's 135 (Ø 110) blocks all but Mercury's. So the arbors cannot all run
-   from a front plate to a back plate. Each is held by the plates next to its own wheels (15.3).
-2. **The year train's first two stages sit behind the back plate.** Its 97-tooth wheel is on an
-   arbor 50.5 mm from the axis and is 99 mm across, so it reaches the axis itself. It can only
-   turn where the stack has ended. The 24:1 motor reduction shares that space.
-3. **The Moon train is 48/23 × 31/17 × 39/12** (15.2): the accepted ratio in three small meshes.
-4. **The drum is Ø 100, not Ø 95.** At module 0.8 the 12-tooth pinion at the Earth (42.5 mm out)
-   needs 48.3 mm of radius [D: 42.5 + 0.8 × (6 + 1 + 0.3)]. Ø 100 is inside the photograph's
-   ±10 % (§14.2). The alternative, a smaller module, goes below the tested default.
-5. **The setting clutches are at the back**, as clamping hubs (15.4), because three arms stack in
-   8 mm behind the drum and leave no room for clutched hubs there.
+The concept (§4–§7, §14.4) fixed the ratios and the look. It did not lay the wheels out in three
+dimensions. Doing that showed places where wheels would have passed through each other or through
+the drum's wall. None of the changes alters a ratio or what is seen on the dial, except the drum's
+5 mm. (Paul asked for this account on PR #28, 9 Dec 2026.)
+
+**1. Five plates instead of two.**
+- **The concept (§4.3):** each planet's intermediate arbor runs from a front plate to a back
+  plate, "at different angles round the axis, each clear of the others' wheels".
+- **What stops it:** the wheels on the centre tubes are full discs, so standing at a different
+  angle does not avoid them. The Earth's 135-tooth wheel is Ø 110 (radius 54.8 over the tips
+  [D: 0.8 × 137 / 2]). Venus's arbor stands 53.2 mm from the axis, Saturn's 36.8, Mars's 33.2 and
+  Jupiter's 28.4 (§4.3). All four would have to pass through that wheel. Only Mercury's (80.8 mm)
+  clears it.
+- **Now:** each arbor is short and is held by the plates next to its own two wheels (15.3). That
+  needs a bridge plate and a mid plate between the front and back ones, and a rear plate for the
+  motor.
+- **Cost:** three more printed plates; the bridge and mid plates add 9 mm of depth. Jupiter's and
+  Mars's arbors are held in one plate only, by two bearings side by side, which the test rig
+  should confirm.
+
+**2. The year train's first two stages sit behind the back plate.**
+- **The concept (§4.3):** the year train (15/99 × 13/97 × 12/89) was counted inside the same stack
+  as the planet trains.
+- **What stops it:** the 97-tooth wheel is 99 mm across on an arbor 50.5 mm from the axis
+  [D: (12 + 89) / 2 at module 1.0], so its rim comes within 1 mm of the axis. It would cut through
+  the tube stack at any level the tubes pass.
+- **Now:** those two stages turn behind the back plate, where the tubes have ended. The 24:1 motor
+  reduction shares that space.
+- **Cost:** about 20 mm of depth between the back plate and the rear plate. The module is 166.5 mm
+  deep behind the dial, the same as M2's 166 mm.
+
+**3. The Moon train is 48/23 × 31/17 × 39/12** (15.2).
+- **The concept:** the accepted 78/23 × 62/17, plus an idler so that the Moon turns forwards (§3).
+  When the drum was approved (A′, §14.4), the concept already warned that this train does not fit
+  inside it at module 0.8: its 62-tooth wheel reaches 66 mm from the axis and the drum's radius
+  was 47.5. It gave two ways out: module 0.5 with 12 mm faces, or a more compact train to be
+  searched for in the detail design.
+- **Now:** the search found one. 48 × 31 × 39 / (23 × 17 × 12) = 4836/391, exactly the accepted
+  ratio, so the error is still +0.578°/century. Three meshes turn the Moon forwards with no idler,
+  and every wheel stays inside r 48.5 mm.
+- **Cost:** two compounds instead of one. The faces go from 8 mm to 6 mm, which narrows the Moon's
+  clutch window to 9 … 12 N·mm on the assumed load. The alternative, module 0.5, would put the
+  Moon on teeth smaller than anything the tolerance test covers.
+
+**4. The drum is Ø 100, not Ø 95.**
+- **The concept:** Ø 95, measured from the photograph to ±10 % (§14.2).
+- **What stops it:** the Earth is 42.5 mm from the axis, and the Moon's 12-tooth pinion sits
+  there. At module 0.8 the pinion with its clearance needs 48.3 mm of radius
+  [D: 42.5 + 0.8 × (6 + 1 + 0.3)]; Ø 95 gives 47.5.
+- **Now:** Ø 100, inside the photograph's uncertainty.
+- **The alternative:** keep Ø 95 with a smaller module for the Moon train, below the tested
+  default.
+
+**5. The drum is 26 mm deep.**
+- **The concept:** "a shallow drum", with no depth given.
+- **Why 26 mm:** the three-mesh train needs three levels of 6 mm wheels, with their gaps and the
+  two walls.
+- **The alternative:** 20 mm with 4 mm faces. On the present load estimate (3 N·mm, generous) the
+  clutch window would then close. If the rig shows the Moon's load is much lower, 20 mm becomes
+  possible.
+
+**6. The setting clutches are at the back**, as clamping hubs (15.4).
+- **The concept (§4.5; architecture §7):** each arm slips on its own friction hub at the front.
+- **What stops it:** Mars's, Jupiter's and Saturn's arms come out from behind the drum and stack
+  within 8 mm. There is no room for three clutched hubs there.
+- **Now:** a planet is still set by turning its arm by hand. What slips is the planet's output
+  wheel on its tube, at the back. Nothing changes in how the clock is set.
+- **Cost:** printed clamps may relax over time; the rig should check that. The fallback is M1's
+  wave-washer clutch.
+
+**7. The motor reduction is at module 1.25,** not the 1.0 of §6 and §11 item 3. It is the same
+reduction as M2's (12/48 × 12/72 at module 1.25, `docs/m2-design.md` §3), inside D4's range of
+1.0–1.25 for motor reductions. The concept's 1.0 was not carried into the model
+(`M_MOTOR` in `mechanism.py`); the year train stays at 1.0.
 
 ### 15.2 The Moon train
 
