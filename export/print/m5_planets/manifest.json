@@ -1,0 +1,1126 @@
+{
+ "model": "m5_planets",
+ "unique_parts": 58,
+ "printed_parts": 74,
+ "sets": {},
+ "parts": [
+  {
+   "names": [
+    "earth_cluster_front"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    109.6,
+    109.6,
+    19.0
+   ],
+   "note": "15, 17, 35 and 135 teeth (module 0.8): the drivers of Jupiter, Saturn, Mars and Mercury",
+   "file": "earth_cluster_front.stl",
+   "overhang_mm2": 230.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "earth_cluster_rear"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    90.4,
+    90.4,
+    13.0
+   ],
+   "note": "70 (Venus's driver) and the year train's 89 (module 1.0, 8 mm)",
+   "file": "earth_cluster_rear.stl",
+   "overhang_mm2": 157.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "earth_clamp_collar"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    18.0,
+    18.0,
+    4.5
+   ],
+   "note": "split collar with an M2 pinch screw, keyed to the 89 by two pins: it grips the Earth tube and is the Earth's setting clutch, 195-425 N\u00b7mm (docs/gear-trains.md \u00a78)",
+   "file": "earth_clamp_collar.stl",
+   "overhang_mm2": 18.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "mercury_wheel_67"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    55.2,
+    55.2,
+    4.0
+   ],
+   "note": "driven by the Earth's 135",
+   "file": "mercury_wheel_67.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "mercury_pinion_136"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    110.4,
+    110.4,
+    4.0
+   ],
+   "note": "",
+   "file": "mercury_pinion_136.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "mercury_output_66"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    54.4,
+    54.4,
+    4.0
+   ],
+   "note": "clamped on the \u00d84 tube: Mercury's setting clutch",
+   "file": "mercury_output_66.stl",
+   "overhang_mm2": 22.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "venus_wheel_63"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    52.0,
+    52.0,
+    4.0
+   ],
+   "note": "driven by the Earth's 70",
+   "file": "venus_wheel_63.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "venus_pinion_79"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    64.8,
+    64.8,
+    4.0
+   ],
+   "note": "",
+   "file": "venus_pinion_79.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "venus_output_54"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    44.8,
+    44.8,
+    4.0
+   ],
+   "note": "clamped on the \u00d85 tube: Venus's setting clutch",
+   "file": "venus_output_54.stl",
+   "overhang_mm2": 22.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "mars_wheel_48"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    40.0,
+    40.0,
+    4.0
+   ],
+   "note": "driven by the Earth's 35",
+   "file": "mars_wheel_48.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "mars_pinion_35"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    29.6,
+    29.6,
+    4.0
+   ],
+   "note": "",
+   "file": "mars_pinion_35.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "mars_output_48"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    40.0,
+    40.0,
+    4.0
+   ],
+   "note": "clamped on the \u00d88 tube: Mars's setting clutch",
+   "file": "mars_output_48.stl",
+   "overhang_mm2": 22.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "jupiter_wheel_56"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    46.2,
+    46.2,
+    4.0
+   ],
+   "note": "driven by the Earth's 15",
+   "file": "jupiter_wheel_56.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "jupiter_pinion_17"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    15.1,
+    15.2,
+    4.0
+   ],
+   "note": "",
+   "file": "jupiter_pinion_17.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "jupiter_output_54"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    44.8,
+    44.8,
+    4.0
+   ],
+   "note": "clamped on the \u00d89 tube: Jupiter's setting clutch",
+   "file": "jupiter_output_54.stl",
+   "overhang_mm2": 22.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "saturn_wheel_75"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    61.6,
+    61.6,
+    4.0
+   ],
+   "note": "driven by the Earth's 17",
+   "file": "saturn_wheel_75.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "saturn_pinion_12"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    11.7,
+    11.7,
+    4.0
+   ],
+   "note": "",
+   "file": "saturn_pinion_12.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "saturn_output_80"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    65.1,
+    65.1,
+    4.0
+   ],
+   "note": "clamped on the \u00d810 tube: Saturn's setting clutch",
+   "file": "saturn_output_80.stl",
+   "overhang_mm2": 22.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "Y2_pinion_12"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    14.4,
+    14.4,
+    8.0
+   ],
+   "note": "",
+   "file": "Y2_pinion_12.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "Y2_wheel_97"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    98.5,
+    98.5,
+    8.0
+   ],
+   "note": "",
+   "file": "Y2_wheel_97.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "Y1_pinion_13"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    15.4,
+    15.4,
+    8.0
+   ],
+   "note": "",
+   "file": "Y1_pinion_13.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "Y1_wheel_99"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    100.7,
+    100.8,
+    8.0
+   ],
+   "note": "",
+   "file": "Y1_wheel_99.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "D_pinion_15"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    17.2,
+    17.1,
+    8.0
+   ],
+   "note": "on the daily arbor D: 1 turn per mean day",
+   "file": "D_pinion_15.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "D_wheel_72"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    91.8,
+    91.8,
+    6.0
+   ],
+   "note": "",
+   "file": "D_wheel_72.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "R1_pinion_12"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    17.8,
+    17.8,
+    6.0
+   ],
+   "note": "",
+   "file": "R1_pinion_12.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "R1_wheel_48"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    61.8,
+    61.8,
+    6.0
+   ],
+   "note": "",
+   "file": "R1_wheel_48.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "motor_pinion_12"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    18.2,
+    18.2,
+    7.7
+   ],
+   "note": "pressed on the motor's D-shaft; it comes out with the motor through the rear plate's hole (D16)",
+   "file": "motor_pinion_12.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "motor_adapter"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    42.3,
+    66.0,
+    7.0
+   ],
+   "note": "motor adapter (D16): 2 x M3 x 8 into heat-set inserts in the rear plate",
+   "file": "motor_adapter.stl",
+   "overhang_mm2": 361.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "front_plate"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    284.0,
+    284.0,
+    8.0
+   ],
+   "note": "carries the Saturn tube, and the dial on its boss",
+   "file": "front_plate.stl",
+   "overhang_mm2": 40.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "bridge_plate"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    284.0,
+    284.0,
+    5.0
+   ],
+   "note": "carries the Jupiter, Mars and Saturn arbors and steadies the Earth tube",
+   "file": "bridge_plate.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "mid_plate"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    284.0,
+    284.0,
+    4.0
+   ],
+   "note": "holds the fixed \u00d86 tube (the Moon's sun wheel)",
+   "file": "mid_plate.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "back_plate"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    284.0,
+    284.0,
+    4.0
+   ],
+   "note": "holds the fixed \u00d83 arbor",
+   "file": "back_plate.stl",
+   "overhang_mm2": 40.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "rear_plate"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    284.0,
+    284.0,
+    4.0
+   ],
+   "note": "the motor plugs in here (D16)",
+   "file": "rear_plate.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "pillar_a_0",
+    "pillar_a_1",
+    "pillar_a_2",
+    "pillar_a_3"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    10.0,
+    10.0,
+    16.5
+   ],
+   "note": "",
+   "file": "pillar_a_0.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "pillar_b_0",
+    "pillar_b_1",
+    "pillar_b_2",
+    "pillar_b_3"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    10.0,
+    10.0,
+    39.5
+   ],
+   "note": "",
+   "file": "pillar_b_0.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "pillar_c_0",
+    "pillar_c_1",
+    "pillar_c_2",
+    "pillar_c_3"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    10.0,
+    10.0,
+    11.0
+   ],
+   "note": "",
+   "file": "pillar_c_0.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "pillar_d_0",
+    "pillar_d_1",
+    "pillar_d_2",
+    "pillar_d_3"
+   ],
+   "material": "PETG",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    10.0,
+    10.0,
+    19.5
+   ],
+   "note": "",
+   "file": "pillar_d_0.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "dial"
+   ],
+   "material": "dial",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    275.0,
+    275.0,
+    3.0
+   ],
+   "note": "plain in part 1: the rays, the lettering and the fixing come in part 2",
+   "file": "dial.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "zodiac_band_0",
+    "zodiac_band_1",
+    "zodiac_band_2",
+    "zodiac_band_3"
+   ],
+   "material": "gold",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    171.5,
+    171.5,
+    3.0
+   ],
+   "note": "one of four 90\u00b0 segments (the band is larger than the bed); plain in part 1",
+   "file": "zodiac_band_0.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "arm_saturn"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    135.1,
+    51.2,
+    2.5
+   ],
+   "note": "pressed on its tube",
+   "file": "arm_saturn.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "planet_saturn"
+   ],
+   "material": "gold",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    3.5,
+    3.5,
+    3.2
+   ],
+   "note": "\u00d83.5 gilt sphere [E: \u00a714.2]",
+   "file": "planet_saturn.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "arm_jupiter"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    63.4,
+    76.2,
+    2.5
+   ],
+   "note": "pressed on its tube",
+   "file": "arm_jupiter.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "planet_jupiter"
+   ],
+   "material": "gold",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    5.0,
+    5.0,
+    4.7
+   ],
+   "note": "\u00d85 gilt sphere [E: \u00a714.2]",
+   "file": "planet_jupiter.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "arm_mars"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    13.0,
+    70.5,
+    2.5
+   ],
+   "note": "pressed on its tube",
+   "file": "arm_mars.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "planet_mars",
+    "planet_venus"
+   ],
+   "material": "gold",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    3.0,
+    3.0,
+    2.7
+   ],
+   "note": "\u00d83 gilt sphere [E: \u00a714.2]",
+   "file": "planet_mars.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "arm_venus"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    25.8,
+    23.5,
+    3.0
+   ],
+   "note": "pressed on its tube",
+   "file": "arm_venus.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "arm_mercury"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    18.8,
+    14.4,
+    3.0
+   ],
+   "note": "pressed on its tube",
+   "file": "arm_mercury.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "planet_mercury"
+   ],
+   "material": "gold",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    2.5,
+    2.5,
+    2.2
+   ],
+   "note": "\u00d82.5 gilt sphere [E: \u00a714.2]",
+   "file": "planet_mercury.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "moon_sun_wheel_48"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    40.0,
+    40.0,
+    6.0
+   ],
+   "note": "fixed: pressed on the \u00d86 tube that the mid plate holds still",
+   "file": "moon_sun_wheel_48.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "moon_compound_23_31"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    26.3,
+    26.4,
+    12.6
+   ],
+   "note": "turns on a \u00d82 pin in the drum",
+   "file": "moon_compound_23_31.stl",
+   "overhang_mm2": 59.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "moon_compound_17_39"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    32.3,
+    32.3,
+    12.6
+   ],
+   "note": "",
+   "file": "moon_compound_17_39.stl",
+   "overhang_mm2": 42.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "moon_pinion_12"
+   ],
+   "material": "PLA",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    11.6,
+    11.6,
+    6.0
+   ],
+   "note": "pressed on the Moon arbor, at the Earth",
+   "file": "moon_pinion_12.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "earth_drum"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    100.0,
+    100.0,
+    24.9
+   ],
+   "note": "the \u00d8100 raised central disc: pressed on the Earth tube, it carries the Moon train and the Earth",
+   "file": "earth_drum.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "drum_cover"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    100.0,
+    100.0,
+    1.5
+   ],
+   "note": "the drum's face; the pins seat in it",
+   "file": "drum_cover.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "moon_arm"
+   ],
+   "material": "black",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    5.0,
+    12.1,
+    1.5
+   ],
+   "note": "a friction fit on the Moon arbor: the Moon's setting clutch, 9-12 N\u00b7mm (docs/gear-trains.md \u00a78)",
+   "file": "moon_arm.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "moon"
+   ],
+   "material": "silver",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    2.5,
+    2.5,
+    2.2
+   ],
+   "note": "",
+   "file": "moon.stl",
+   "overhang_mm2": 0.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "planet_earth"
+   ],
+   "material": "gold",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    5.0,
+    5.0,
+    4.7
+   ],
+   "note": "\u00d85 gilt sphere on the Moon arbor's tip",
+   "file": "planet_earth.stl",
+   "overhang_mm2": 3.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  },
+  {
+   "names": [
+    "sun"
+   ],
+   "material": "gold",
+   "nozzle": 0.4,
+   "set": "",
+   "size": [
+    18.0,
+    18.0,
+    6.0
+   ],
+   "note": "\u00d818 gilt sunburst (plain here) with a \u00d810 dome, on the fixed arbor",
+   "file": "sun.stl",
+   "overhang_mm2": 7.0,
+   "fits_single": true,
+   "fits_dual": true,
+   "mesh_ok": true
+  }
+ ]
+}

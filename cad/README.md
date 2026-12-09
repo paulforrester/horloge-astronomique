@@ -55,6 +55,7 @@ python3 -m venv .venv-cad && .venv-cad/bin/pip install -r cad/requirements.txt
 | `m2_main_dial/mechanism.py`, `calendar.py`, `calendar_logic.py`, `dial.py`, `full.py` | M2 detailed design, proposed: [`docs/m2-design.md`](../docs/m2-design.md). `python -m cad.modules.m2_main_dial.full` checks the whole module |
 | `test_rig/rig.py`, `test_rig/coupons.py` | Test rig and tolerance coupons (with a worm test since PR #5): [`docs/test-rig.md`](../docs/test-rig.md). `python -m cad.modules.test_rig.rig` checks the rig and writes renders to `export/test_rig/` |
 | `m7_weekdays/mechanism.py` | M7 weekday carousel, detailed design for review: [`docs/m7-design.md`](../docs/m7-design.md) §13. `python -m cad.modules.m7_weekdays.mechanism` checks it and writes renders to `export/m7_weekdays/` |
+| `m5_planets/mechanism.py` | M5 planetarium, detailed design part 1 for review: [`docs/m5-design.md`](../docs/m5-design.md) §15. `python -m cad.modules.m5_planets.mechanism` checks it and writes renders to `export/m5_planets/` |
 
 ## Print files
 

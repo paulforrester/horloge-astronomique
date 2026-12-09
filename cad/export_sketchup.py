@@ -28,6 +28,7 @@ from cad.modules.m1_time import mechanism as m1
 from cad.modules.m2_main_dial import e6
 from cad.modules.m2_main_dial import feasibility
 from cad.modules.m2_main_dial import full as m2_full
+from cad.modules.m5_planets import mechanism as m5
 from cad.modules.m7_weekdays import mechanism as m7
 from cad.modules.test_rig import coupons, rig
 
@@ -42,6 +43,7 @@ MODELS = {
     "test_rig": lambda: rig.build()[0],
     "tolerance_coupons": lambda: coupons.build(),
     "m7_weekdays": lambda: m7.build()[0],
+    "m5_planets": lambda: m5.build()[0],
 }
 TOLERANCE = {"m2_main_dial": 0.3}      # mm chord error; the whole module is large
 _M2_MECH = ("centre", "centre_wheels", "trains", "shafts", "differentials", "interfaces", "drive", "sensors",
@@ -62,6 +64,11 @@ EXPLODE = {                             # model -> exploded() arguments (front o
     "m7_weekdays": dict(axis=1, offsets={"figures": 120.0, "carousel": 60.0, "drive": -30.0, "frame": -15.0},
                         item_offsets={"turntable": 85.0, "magnet_sunday": 85.0, "brg_turntable_61806": 40.0,
                                       "rail": 25.0}, spread=0.0, use_item_explode=False),   # apart up the carousel's axis
+    "m5_planets": dict(offsets={"arms": 150.0, "cover": 120.0, "moon": 95.0, "drum": 70.0, "front": 40.0,
+                                "plates": 0.0, "outputs": 0.0, "trains": 0.0, "cluster": 0.0, "stack": 0.0,
+                                "year": -40.0, "drive": -70.0},
+                       spread=1.6, spread_groups=("plates", "outputs", "trains", "cluster", "year", "drive"),
+                       use_item_explode=False),    # apart along the arbor
 }
 
 

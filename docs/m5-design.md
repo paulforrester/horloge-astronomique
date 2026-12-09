@@ -1,11 +1,12 @@
-# M5 planetary dial and Moon-phase globe: concept gate
+# M5 planetary dial and Moon-phase globe: concept gate and detail design
 
 Phase 2, module M5: the Copernican planetary dial above the lion gallery (I14) and the Moon-phase
 globe in the lunette above it (I15). One stepper turns M5's daily arbor at 1 rev per mean day
 (`docs/gear-trains.md` §7). Every ratio after it is gearing, from the trains accepted in Phase 1.
 
-**Status: concept accepted** (Paul, PR #20, 7 Nov 2026: "M5 & M6 design recommendations are
-approved"; the decisions are in §11). The detail design follows in its own PR, after M7's. Tags as in `docs/reference-notes.md`.
+**Status: detail design, part 1 (the planetarium) for review (§15).** The concept was accepted
+(Paul, PR #20, 7–8 Nov 2026; decisions in §11 and §14.4). Part 2 will add the Moon-phase globe.
+Tags as in `docs/reference-notes.md`.
 
 <p align="center"><img src="img/m5/m5_concept.png" width="980" alt="Schematic: the planetary dial and Moon globe in elevation; side section of the coaxial planet stack with the reverted pairs; the Moon gearing on the Earth arm, with the idler"></p>
 
@@ -369,3 +370,181 @@ Fall back to module 0.5 with 12 mm faces if no better train is found. The Earth 
 
 **Decided: A′** (Paul, 8 Nov 2026: "I approve the M5 & M6 proposals"). It replaces A in §11 item 2.
 Everything else in §11 stands.
+
+## 15. Detail design, part 1: the planetarium
+
+`cad/modules/m5_planets/mechanism.py`; tests in `cad/tests/test_m5.py`. Coordinates: origin at the
+dial's centre on its face, +X right, +Y up, +Z towards the viewer. Longitudes run counter-clockwise
+from 0° at +X, as on the original (§14.1).
+
+The detail design comes in two parts, so each can be checked before the next:
+- **Part 1 (this section):** the coaxial stack, the year train, the five planet trains, the Moon
+  train in the Earth's drum, the arms, the plates and the motor.
+- **Part 2 (next PR):** the Moon-phase globe with its belt and cassette (§7 B), the dial's rays
+  and lettering, the zodiac band and how it is fixed, the sensors, and the endshake of every
+  tube.
+
+<p align="center"><img src="img/m5/m5_front.png" width="430" alt="Model, front: azure dial, gilt band, black central drum with the Earth and Moon on it, Mercury and Venus in front, Mars, Jupiter and Saturn on arms from behind the drum"> <img src="img/m5/m5_side.png" width="470" alt="Model, side: arms and drum in front of five plates with the wheels between them, the motor behind"></p>
+<p align="center"><img src="img/m5/m5_three_quarter.png" width="450" alt="Model, three-quarter with plates hidden"> <img src="img/m5/m5_drum.png" width="380" alt="The Moon train: the fixed 48, the compounds 23/31 and 17/39, the pinion 12"></p>
+
+*The model at the moment of Paul's photograph (30 Oct 2026, 09:08 UT): every planet at its mean
+longitude (§14.1), the Moon 19.2 days old. Compare with the photograph in §14. The dial and band
+are plain in part 1.*
+
+### 15.1 What changed from the concept, and why
+
+1. **Five plates, not two.** A wheel centred on the axis blocks every arbor that stands inside
+   its radius, and the Earth's 135 (Ø 110) blocks all but Mercury's. So the arbors cannot all run
+   from a front plate to a back plate. Each is held by the plates next to its own wheels (15.3).
+2. **The year train's first two stages sit behind the back plate.** Its 97-tooth wheel is on an
+   arbor 50.5 mm from the axis and is 99 mm across, so it reaches the axis itself. It can only
+   turn where the stack has ended. The 24:1 motor reduction shares that space.
+3. **The Moon train is 48/23 × 31/17 × 39/12** (15.2): the accepted ratio in three small meshes.
+4. **The drum is Ø 100, not Ø 95.** At module 0.8 the 12-tooth pinion at the Earth (42.5 mm out)
+   needs 48.3 mm of radius [D: 42.5 + 0.8 × (6 + 1 + 0.3)]. Ø 100 is inside the photograph's
+   ±10 % (§14.2). The alternative, a smaller module, goes below the tested default.
+5. **The setting clutches are at the back**, as clamping hubs (15.4), because three arms stack in
+   8 mm behind the drum and leave no room for clutched hubs there.
+
+### 15.2 The Moon train
+
+- **48/23 × 31/17 × 39/12 = 58032/4692 = 4836/391**, which is exactly 78/23 × 62/17 [D]. So the
+  ratio and its error are the ones accepted in Phase 1: **+0.578°/century** in the Moon's phase.
+- **Three external meshes**, so the Moon turns forwards with no idler (§3). A test turns the drum
+  7° and checks that the three meshes stay clear with the Moon turning +12.37 times as far, and
+  that they clash with it turning backwards.
+- It is the smallest three-mesh train that meets 1°/century with pinions of 12 teeth or more
+  [D: exhaustive search, pinions 12–24, wheels ≤ 56; it found only one other ratio, which is
+  further off].
+- **Where it sits.** The fixed 48 is on the fixed Ø6 tube. The compounds 23/31 and 17/39 turn on
+  Ø2 pins in the drum, and the 12 is on the Moon arbor at the Earth. Every wheel is inside
+  r 48.5 mm.
+- **Strength** [D: `tools.ratios check`, module 0.8, 6 mm faces]: capacity 24 N·mm at the Moon
+  arm, running safety factor 8, clutch window **9 … 12 N·mm**. The window is narrow. It follows
+  from the 3 N·mm load assumed for a 2.5 mm sphere on an 8 mm arm [E, generous]. The test rig
+  should measure the real friction; if it is as small as expected, the window opens downwards.
+- The drum is **26 mm deep** (z 9.4 … 35.8) for three 6 mm stages. That is deeper than the
+  original's disc looks. With 4 mm faces it would be 20 mm, but the clutch window would close
+  under the present load estimate.
+
+### 15.3 The stack, the levels and the arbors
+
+**Tubes** (D4: 0.45 mm wall, on the fixed Ø3 arbor; seven tubes is D4's limit):
+
+| Tube | Length [D: model] | Front | Back |
+|---|---|---|---|
+| Ø3 arbor, fixed | 136 mm | the Sun | pressed in the back plate |
+| 4 Mercury | 129 | arm | output 66 |
+| 5 Venus | 120 | arm | output 54 |
+| 6 **fixed** | 97 | the Moon's 48 (inside the drum) | pressed in the mid plate |
+| 7 Earth | 85 | the drum | the cluster and its clamp |
+| 8 Mars | 35 | arm | output 48 |
+| 9 Jupiter | 28 | arm | output 54 |
+| 10 Saturn | 20 | arm | output 80; runs in the front plate |
+
+**Levels, from the dial backwards** (z in mm, dial face = 0):
+
+| Level | z | What |
+|---|---|---|
+| Sun, Mercury and Venus arms, drum, Mars, Jupiter and Saturn arms | +44 … +1 | in front of the dial |
+| Dial | −3 … 0 | |
+| Front plate | −11 … −7 | |
+| Saturn, Jupiter, Mars outputs | −16.5 … −12.5, −21.5 … −17.5, −26.5 … −22.5 | 80, 54, 48 with their pinions 12, 17, 35 |
+| **Bridge plate** | −32.5 … −27.5 | bearings of the Jupiter, Mars and Saturn arbors; steadies the Earth tube |
+| The Earth's cluster | −37.5 … −66.5 | 15, 17, 35, 135, 70 (module 0.8), then the year train's 89 (module 1.0, 8 mm) |
+| Clamp collar | −71 … −66.5 | the Earth's clutch |
+| **Mid plate** | −76 … −72 | holds the fixed Ø6 tube; Venus's bearing |
+| Venus, Mercury outputs | −81 … −77, −86 … −82 | 54, 66 with their pinions 79, 136 |
+| **Back plate** | −91 … −87 | holds the Ø3 arbor |
+| Year stage 2 (13/97) and reduction 12/72 | −100.5 … −92.5 | |
+| Year stage 1 (15/99) and reduction 12/48 | −109.5 … −101.5 | |
+| **Rear plate** | −114.5 … −110.5 | the motor plugs in here (D16) |
+| Motor | −166.5 … −118.5 | |
+
+- **Depth: 166.5 mm behind the dial face and 49 mm in front** [D: model]. M2 needs 166 mm behind
+  (`docs/m2-design.md` §2).
+- **The cluster is two prints** joined by three Ø2 pins. Each has its largest wheel on the bed
+  and smaller wheels above, so neither needs support.
+- **Where the arbors stand** [D: a search over the angles; the model's interference check
+  confirms it]. Each must clear every wheel it passes:
+
+| Arbor | From the axis | At | Held in |
+|---|---|---|---|
+| Jupiter | 28.4 mm | 67° | bridge plate (two MR85ZZ) |
+| Mars | 33.2 | 160° | bridge plate (two MR85ZZ) |
+| Saturn | 36.8 | 224° | bridge plate (two) and front plate |
+| Venus | 53.2 | 329° | mid and back plates |
+| Mercury | 80.8 | 204° | front and back plates |
+| Y2 (year, 12 and 97) | 50.5 | 111° | back and rear plates |
+| Y1, D (daily), R1 | — | behind the back plate | back and rear plates |
+
+- **Jupiter's and Mars's arbors are held in one plate only**, by two bearings side by side. They
+  cannot reach the front plate: Saturn's output wheel (r 32.8) is in the way. Their wheels
+  overhang by 10–15 mm each side. The loads are a few N·mm [E]; the test rig should confirm that
+  the play is acceptable.
+- **Plates:** five PETG discs Ø 284 (they fit the bed), on four M4 tie rods at r 134 with printed
+  spacers. They are hidden behind the Ø 275 dial and its band.
+
+### 15.4 Setting clutches
+
+- **Each planet:** its output wheel is a clamping hub (a slit and an M2 pinch screw, D4) on its
+  tube. Turning the arm by hand slips the wheel on the tube. Windows from
+  `docs/gear-trains.md` §8: 30 … 87–122 N·mm.
+- **The Earth:** a PETG clamp collar behind the 89, keyed to it by two pins: 195 … 425 N·mm. On a
+  Ø7 tube that needs about 190 N of grip [D: 195 / (0.3 × 3.5)], which loads the brass at 6 MPa
+  [D: 186 N / (7 × 4.5 mm)] and squeezes it by under 2 µm [D: p r² / (E t), with E ≈ 100 GPa [E]]. The
+  tube inside has 50 µm of clearance all round (D4), so it stays free.
+- **The Moon:** the Moon arm is a friction fit on its Ø2 arbor: 9 … 12 N·mm.
+- **[E] to confirm on the rig:** that printed clamps hold their grip over time (creep). The
+  fallback is M1's wave-washer clutch (`docs/m1-design.md` §9.5).
+
+### 15.5 Senses and ratios (tested)
+
+- motor → R1 → D (daily) → Y1 → Y2 → Earth: five meshes, so the Earth turns against the motor.
+  The firmware sets the motor's direction so that the Earth turns counter-clockwise.
+- Every planet turns with the Earth (two meshes each). The Moon gains on the Earth (15.2).
+- The trains in the model are the trains in `spec/clock.yaml`, mesh for mesh; a test compares
+  them. The ratio errors are those of `docs/gear-trains.md` §8: Earth −0.012, Mercury −0.096,
+  Venus +0.54, Mars −0.67, Jupiter −0.52, Saturn +0.51, Moon +0.58 °/century.
+
+### 15.6 Checks (`pytest cad/tests/test_m5.py`)
+
+| Check | Result |
+|---|---|
+| Interference, 123 parts | **none** |
+| Bed fit, single and dual nozzle | every printed part fits; the plates are Ø 284, the dial Ø 275 |
+| Trains equal the spec; both meshes of each planet on one centre distance | yes |
+| Every mesh engaged (18 meshes: 0.4 mm closer clashes) | yes |
+| The Moon train turning with the drum | clear forwards, clashes backwards |
+| Arms: each turning body against every other, at 24 angles | never touch |
+| The motor draws out through the rear plate (5, 15, 30 mm) | clear |
+| Strength (`tools.ratios check`) | 25 trains, 0 problems; planets' safety factor ≥ 17 at module 0.8 |
+
+### 15.7 Print and SketchUp files
+
+- `export/print/m5_planets/`: 58 distinct STLs for 74 prints, with the manifest. Every wheel and
+  plate prints flat with no support.
+- `export/sketchup/m5_planets.dae` and `m5_planets_exploded.dae` (apart along the arbor).
+
+<p align="center"><img src="img/m5/m5_exploded.png" width="800" alt="Model, exploded along the arbor, plates hidden"></p>
+
+### 15.8 Shared files changed
+
+- `spec/clock.yaml`: `gear_module: 0.8` on the five planet trains; `M5.moon_arm` in its new form
+  (same ratio). `docs/gear-trains.md` §8 is regenerated from it, with a note in its §7. Only M5's
+  rows change: the planets' capacities, the Moon's row, and the Earth's load (139 → 144 N·mm,
+  from the Moon's third mesh).
+
+### 15.9 Open items, and what Paul is asked
+
+1. **Approve the Moon train's new form** (15.2) and **the Ø 100 drum** (15.1 item 4).
+2. **The drum's depth, 26 mm.** Accept it, or accept 4 mm Moon faces (20 mm) if the rig shows
+   the Moon's load is well under 3 N·mm.
+3. **For part 2:** the Moon globe's axis is still not known (§8). A photograph of the globe from
+   the side would settle it.
+4. **To confirm on the test rig [E]:** the clamp clutches' grip over time; the single-plate
+   Jupiter and Mars arbors; Ø2 pins as bearings for the Moon compounds; module 0.8 teeth with the
+   0.2 mm nozzle.
+5. **Not modelled yet:** the pinch screws themselves, thrust faces and endshake, the cover's
+   fixing, the dial's fixing to the front plate's boss, the band's carrier, the Halls (index on
+   D, witness on the Earth), and the tabs to the works' frame.

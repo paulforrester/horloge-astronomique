@@ -57,7 +57,7 @@ adding precision later without rebuilding, is in
 | [`docs/m1-design.md`](docs/m1-design.md) | Phase 2: M1, the mean-time dial in the lion gallery, the legal-time hands (M1b) and the releases. Concept and detail design |
 | [`docs/e2-design.md`](docs/e2-design.md) | Phase 2: E2, the four ages and Death in the lower hall. Concept accepted; detail design part 1 (layout, ring, selection), part 2a (stops, walk drive, state module) and part 2b (counting trains) |
 | [`docs/e1-design.md`](docs/e1-design.md) | Phase 2: E1, the two genies beside the mean-time dial: the bell genie (A1) and the hourglass genie (A2). Concept accepted (one motor, a count wheel, a cross shaft); detail design part 1 (trains, strike, glass drive) |
-| [`docs/m5-design.md`](docs/m5-design.md) | Phase 2: M5, the planetary dial and the Moon-phase globe. Concept accepted (PR #20) |
+| [`docs/m5-design.md`](docs/m5-design.md) | Phase 2: M5, the planetary dial and the Moon-phase globe. Concept accepted (PR #20); detail design part 1 (the planetarium) for review |
 | [`docs/m6-design.md`](docs/m6-design.md) | Phase 2: M6, the celestial globe (sidereal rotation; precession provided for). Concept accepted (PR #20) |
 | [`docs/m7-design.md`](docs/m7-design.md) | Phase 2: M7, the weekday carousel driven from M2's arbor W. Concept accepted (PR #20); detail design for review |
 | [`docs/design-review.md`](docs/design-review.md) | Project and design review, 9 Dec 2026: what is done, what is open, and the conflicts found between the modules and decisions |
