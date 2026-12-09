@@ -43,7 +43,7 @@ passed on wrongly (one of them by this session). The shared documents (`architec
 | E2 | the four ages and Death | Parts 1, 2a, 2b done (ring, stops, walk drive, state module, counting trains). 168 parts. **Parts 2c (arms, push pins, Death's forearm) and 3 (figures) to do** | #15–#17, #21 |
 | E1 | the two genies | Concept and detail part 1 done (count wheel, strike, glass drive). 71 parts. Hourglass printed; bells by sample set. **Part 2 (figures, plinths, bell mount) to do** | #18, #23, #26; **#27 open** |
 | M7 | weekday carousel | Detail design done. Figures are placeholders | #20, #24 |
-| M5 | planetarium and Moon globe | Concept done. **Detail part 1 (planetarium) in PR #28, open.** Part 2 (Moon globe, dial, sensors) to do | #20; **#28 open** |
+| M5 | planetarium and Moon globe | Concept and detail part 1 (planetarium) done. 123 parts. **Part 2 (Moon globe, dial, sensors) to do** | #20, #28 |
 | M6 | celestial globe | Concept only, all concept decisions settled. No CAD | #20 |
 | M0 | controller, firmware, simulator | Design gate (F1–F10); firmware core with 33 host tests; 100-year simulator run, every train within budget | #19, #22, #25 |
 | E3, E4 | procession (D15), rooster | **Not started** | — |
@@ -55,7 +55,10 @@ passed on wrongly (one of them by this session). The shared documents (`architec
 
 - **PR #27 (E1, docs only):** records the bell decision (a sample set chosen by ear) and where to buy
   it. **Merged by Paul on 9 December, after this review was written.**
-- **PR #28 (M5 part 1):** waits for three decisions (§4.1).
+- **PR #28 (M5 part 1):** **merged by Paul on 9 December, after this review was written**, once the
+  reasons for its changes from the concept were set out on the PR. Its three proposals (the Moon
+  train's new form, the Ø100 drum, the 26 mm drum depth) went in as proposed; `docs/m5-design.md`
+  §15.9 still lists them as questions and should record them as settled.
 
 ---
 
@@ -120,7 +123,7 @@ face. The depths the modules now need:
 | M1 | +6 to −103 | 112 mm (m1-design.md:272) |
 | E1 | +29 to −126 | 155 mm (e1-design.md:595) |
 | M2 | +24 to −166 | 190 mm (m2-design.md:45) |
-| M5 (PR #28) | +49 to −166.5 | 215.5 mm |
+| M5 | +49 to −166.5 | 215.5 mm (m5-design.md §15.3) |
 | M7 | −15 to −250 behind M2's dial face | 235 mm (m7-design.md:356) |
 | E2 | −66 to +235 | 301 mm (e2-design.md:792) |
 
@@ -278,9 +281,9 @@ field for it (`firmware/core/persist.h:135`).
 | # | Item | Recommendation |
 |---|---|---|
 | 1 | **PR #27** (E1 bells, docs) | merged, 9 Dec |
-| 2 | **PR #28, Moon train** 48/23 × 31/17 × 39/12: same ratio, three meshes, no idler | approve |
-| 3 | **PR #28, drum Ø100** instead of Ø95 (inside the photo's ±10 %) | approve |
-| 4 | **PR #28, drum depth 26 mm** (20 mm only if the rig shows a much lighter Moon load) | approve 26 mm |
+| 2 | **PR #28, Moon train** 48/23 × 31/17 × 39/12: same ratio, three meshes, no idler | merged as proposed, 9 Dec |
+| 3 | **PR #28, drum Ø100** instead of Ø95 (inside the photo's ±10 %) | merged as proposed, 9 Dec |
+| 4 | **PR #28, drum depth 26 mm** (20 mm only if the rig shows a much lighter Moon load) | merged as proposed, 9 Dec |
 | 5 | **Order BOM Batch 1** (test rig, coupons, bell samples) and the controller rows | after §6 step 2 corrects the rig |
 
 ### 4.2 Decisions this review raises
@@ -336,7 +339,7 @@ field for it (`firmware/core/persist.h:135`).
 
 ## 6. Proposed order of work
 
-1. **Paul:** decide PR #28's three items (PR #27 is merged).
+1. **Done on 9 December:** PRs #27 and #28 are merged.
 2. **One "consistency" PR** (no new design): renumber D17–D19 and index the decisions; bring the
    spec, the firmware, the simulator and the documents to Bordeaux mean time and to E1's one motor;
    correct the resync rule, the hour's timeline and the quiet-hours rule as decided in §4.2; fix
