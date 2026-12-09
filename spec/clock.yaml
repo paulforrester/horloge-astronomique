@@ -331,6 +331,7 @@ trains:
     accuracy: {max_drift_deg_per_century: 1.0}
     note: "Central Earth tube; every planet train starts here (Schwilgué's arrangement). Same teeth as the other year trains, but 8 mm faces: it carries the whole planetarium (gear-trains.md §5)"
   - id: M5.mercury
+    gear_module: 0.8
     indication: I14
     version: v1
     via: M5.earth
@@ -341,6 +342,7 @@ trains:
     accuracy: {max_drift_deg_per_century: 1.0}
     note: "Reverted pair from the Earth tube; intermediate arbor at 101 mm radius"
   - id: M5.venus
+    gear_module: 0.8
     indication: I14
     version: v1
     via: M5.earth
@@ -351,6 +353,7 @@ trains:
     accuracy: {max_drift_deg_per_century: 1.0}
     note: "Intermediate arbor at 66.5 mm radius"
   - id: M5.mars
+    gear_module: 0.8
     indication: I14
     version: v1
     via: M5.earth
@@ -361,6 +364,7 @@ trains:
     accuracy: {max_drift_deg_per_century: 1.0}
     note: "Intermediate arbor at 41.5 mm radius"
   - id: M5.jupiter
+    gear_module: 0.8
     indication: I14
     version: v1
     via: M5.earth
@@ -371,6 +375,7 @@ trains:
     accuracy: {max_drift_deg_per_century: 1.0}
     note: "Intermediate arbor at 35.5 mm radius"
   - id: M5.saturn
+    gear_module: 0.8
     indication: I14
     version: v1
     via: M5.earth
@@ -386,13 +391,15 @@ trains:
     via: M5.earth
     input_period: "tropical_year"
     target_ratio: "tropical_year / synodic_month"
-    stages: [[78, 23], [62, 17]]
+    stages: [[48, 23], [31, 17], [39, 12]]
+    gear_module: 0.8
     epicyclic: true
-    face_width_mm: 8
+    face_width_mm: 6
     running_output_load_nm: 0.003
     running_load_note: "[E] balanced arm with no train behind it: hub friction 1.5 N·mm (as the default) x 2 margin. The default's extra margin is for downstream trains, which this arm has none of"
     accuracy: {max_drift_deg_per_century: 1.0}
-    note: "Epicyclic: fixed 78-tooth sun wheel, compound planet 23/62 on the Earth arm, 17-tooth pinion on the Moon arm. Rate is relative to the Earth arm, so the drift is in the Moon's phase angle"
+    note: "Epicyclic, inside the Earth's drum (docs/m5-design.md §15): a fixed 48-tooth sun wheel on a fixed tube, compounds 23/31 and 17/39 on the drum, and a 12-tooth pinion on the Moon arm at the Earth. Three external meshes, so the Moon turns forwards without an idler. The ratio is exactly the 78/23 x 62/17 accepted in Phase 1 (4836/391), in smaller wheels at module 0.8 with 6 mm faces. Rate is relative to the Earth arm, so the drift is in the Moon's phase angle"
+
   - id: M5.moon_globe
     indication: I15
     version: v1
